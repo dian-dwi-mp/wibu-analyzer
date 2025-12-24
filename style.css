@@ -1,0 +1,117 @@
+body {
+  background: linear-gradient(135deg, #ffd1ec, #c1d9ff);
+  font-family: "Comic Sans MS", "Trebuchet MS", sans-serif;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #5a255f;
+}
+
+.card {
+  width: 380px;
+  background: #fff0f8;
+  padding: 22px;
+  border-radius: 22px;
+  box-shadow: 0 0 25px rgba(255, 105, 180, 0.5);
+}
+
+h1 {
+  text-align: center;
+  color: #ff4da6;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+  padding: 7px;
+  margin-top: 4px;
+  border-radius: 10px;
+  border: 1px solid #ff9ad5;
+}
+
+button {
+  margin-top: 16px;
+  width: 100%;
+  padding: 10px;
+  background: #ff4da6;
+  border: none;
+  border-radius: 14px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ff1f8f;
+}
+
+.share {
+  background: #8b5cf6;
+}
+.share:hover {
+  background: #7c3aed;
+}
+
+.mascot {
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.mascot img {
+  width: 120px;
+  filter: drop-shadow(0 0 8px #ff7ac8);
+}
+
+.mascot img {
+  transition: transform 0.3s ease;
+}
+
+.mascot.overdrive img {
+  transform: scale(1.2) rotate(5deg);
+}
+
+.hearts {
+  margin-top: 10px;
+  text-align: center;
+  font-size: 22px;
+  animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+  100% { transform: scale(1); }
+}
+
+.result {
+  margin-top: 15px;
+  background: #ffe3f3;
+  padding: 14px;
+  border-radius: 14px;
+  white-space: pre-line;
+  font-size: 14px;
+}
+
+.card {
+  transition: box-shadow 0.4s ease;
+}
+
+.card.low {
+  box-shadow: 0 0 10px #aaa;
+}
+.card.mid {
+  box-shadow: 0 0 25px hotpink;
+}
+.card.high {
+  box-shadow: 0 0 40px deeppink;
+}
+.card.ultimate {
+  box-shadow: 0 0 60px red;
+}
+

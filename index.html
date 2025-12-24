@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Wibu Analyzer ♡</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <div class="card">
+
+    <div class="mascot">
+      <img src="rin_muter.gif" alt="anime mascot">
+    </div>
+
+    <h1>♡ Wibu Analyzer ♡</h1>
+
+    <label>Nama kamu~</label>
+    <input id="nama" placeholder="misal: Aiko-chan">
+
+    <label>Anime tamat (jumlah)</label>
+    <input id="anime" type="number">
+
+    <label>Nonton anime per minggu (jam)</label>
+    <input id="jam" type="number">
+
+    <label>Anime favorit</label>
+    <input id="fav">
+
+    <label>Nangis gara-gara anime (0–10)</label>
+    <input id="nangis" type="number">
+
+    <button id="cekBtn">CEK WIBU LEVEL 💕</button>
+
+    <!-- LOADING -->
+    <div id="loading" style="display:none; margin-top:15px;">
+      <img src="herta.gif" width="120"><br>
+      <b>🧠 sedang membaca aura wibu...</b>
+    </div>
+
+    <div id="hearts" class="hearts"></div>
+    <div id="output" class="result"></div>
+
+    <button id="shareBtn" class="share" style="display:none">
+      SHARE KE STORY 📱
+    </button>
+
+  </div>
+</body>
+</html>
